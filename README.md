@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
  My name is Gundla Madugu Chandrika. I recently completed my B.Tech in Electronics and Communication Engineering from N.B.K.R Institute of Science and Technology with a CGPA of 8.3<br>I have good knowledge of Python, SQL, HTML, CSS, JavaScript, React.js, and MySQL. I developed a Student Management System using React.js, Python, and MySQL, where I implemented CRUD operations and database integration. I also worked on a Dual-Mode Polarization and Pattern Reconfigurable mmWave MIMO Antenna project during my academics.<br>I completed a six-month internship at Smile Electronics Ltd., Bangalore, where I gained experience in testing and analyzing electronic boards and learned about quality checking and troubleshooting.<br>I am a quick learner, a good team player, and eager to start my career as a Software Developer.
 
 ## 🌐 Socials:
